@@ -1,0 +1,9 @@
+Dompet Digital (PWA) - cara pasang TANPA lencana Netlify (GitHub Pages, gratis)
+1. Ekstrak zip ini sehingga terbentuk folder dompet-digital-pwa.
+2. Buat akun di https://github.com lalu klik New repository. Beri nama, misalnya dompet-digital, pilih Public, klik Create repository.
+3. Klik "uploading an existing file", seret SEMUA isi folder dompet-digital-pwa (index.html, manifest.webmanifest, sw.js, dan folder icons), lalu klik Commit changes.
+4. Buka Settings > Pages. Pada Source pilih "Deploy from a branch", branch main, folder /(root), klik Save.
+5. Tunggu 1-2 menit. Alamatnya: https://NAMA-GITHUB.github.io/dompet-digital/
+6. Buka alamat itu di Chrome HP lalu pilih "Pasang aplikasi".
+Alternatif: Cloudflare Pages (Workers & Pages > Create > Pages > Upload assets).
+Catatan: data tersimpan di browser perangkat, jadi unduh cadangan di menu Pengaturan secara berkala.
